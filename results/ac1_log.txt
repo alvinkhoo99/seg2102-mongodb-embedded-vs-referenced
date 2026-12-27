@@ -1,0 +1,87 @@
+
+##### AC1 run started 2026-12-22 22:31:22 #####
+
+=== 1/5 Creating users, role and views ===
+users: built-in read -> ac1_read_user | view only -> ac1_view_user
+  created ecom_embedded_10k.orders_masked
+  created ecom_referenced_10k.orders_masked
+  created ecom_embedded_50k.orders_masked
+  created ecom_referenced_50k.orders_masked
+  created ecom_embedded_250k.orders_masked
+  created ecom_referenced_250k.orders_masked
+
+=== 2/5 Restarting MongoDB with logins (auth + keyfile) switched on ===
+MongoDB did not become primary within 90 s.
+
+##### AC1 run started 2026-12-22 22:36:14 #####
+
+=== 1/5 Creating users, role and views ===
+MongoDB is not running - starting it with logins on (users already exist).
+Logins are already on - using the saved admin account.
+
+=== 3/5 Running AC1 at every tier ===
+{"mongodb_version": "9.0.9", "host_os": "Microsoft Windows Workstation (build 26300)", "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD", "mem_mb": 31967, "python": "3.13.2", "pymongo": "4.20.3", "replica_set": "rs0", "on_battery": null}
+WARNING: report states Python 3.12.10; this is 3.13.2
+
+=== tier 10,000 (10k) ===
+  rule 8: 100/100 sampled orders identical in A and B
+ AC1 ...
+  A AC1_base   mean     0.224 ms  p95     0.307 ms  CV 4.0%  attempt 1
+  A AC1_view   mean     0.306 ms  p95     0.386 ms  CV 2.8%  attempt 1
+  B AC1_base   mean     0.533 ms  p95     0.651 ms  CV 3.9%  attempt 1
+  B AC1_view   mean     0.596 ms  p95     0.722 ms  CV 3.1%  attempt 1
+  A read_role  orders (base query)  allowed        phone yes address yes
+  A read_role  orders_masked        allowed        phone no address no
+  A view_only  orders (base query)  denied (13)    phone - address -
+  A view_only  orders_masked        allowed        phone no address no
+  B read_role  orders (base query)  allowed        phone yes address yes
+  B read_role  orders_masked        allowed        phone no address no
+  B view_only  orders (base query)  denied (13)    phone - address -
+  B view_only  orders_masked        allowed        phone no address no
+  (1s)
+
+=== tier 50,000 (50k) ===
+  rule 8: 100/100 sampled orders identical in A and B
+ AC1 ...
+  A AC1_base   mean     0.261 ms  p95     0.339 ms  CV 4.0%  attempt 1
+  A AC1_view   mean     0.322 ms  p95     0.390 ms  CV 5.5%  attempt 1
+  B AC1_base   mean     0.575 ms  p95     0.732 ms  CV 3.3%  attempt 1
+  B AC1_view   mean     0.624 ms  p95     0.771 ms  CV 5.0%  attempt 1
+  A read_role  orders (base query)  allowed        phone yes address yes
+  A read_role  orders_masked        allowed        phone no address no
+  A view_only  orders (base query)  denied (13)    phone - address -
+  A view_only  orders_masked        allowed        phone no address no
+  B read_role  orders (base query)  allowed        phone yes address yes
+  B read_role  orders_masked        allowed        phone no address no
+  B view_only  orders (base query)  denied (13)    phone - address -
+  B view_only  orders_masked        allowed        phone no address no
+  (1s)
+
+=== tier 250,000 (250k) ===
+  rule 8: 100/100 sampled orders identical in A and B
+ AC1 ...
+  A AC1_base   mean     0.297 ms  p95     0.400 ms  CV 10.8%  attempt 1
+  A AC1_view   mean     0.324 ms  p95     0.411 ms  CV 9.0%  attempt 1
+  B AC1_base   mean     0.690 ms  p95     0.929 ms  CV 10.2%  attempt 1
+  B AC1_view   mean     0.616 ms  p95     0.746 ms  CV 3.8%  attempt 1
+  A read_role  orders (base query)  allowed        phone yes address yes
+  A read_role  orders_masked        allowed        phone no address no
+  A view_only  orders (base query)  denied (13)    phone - address -
+  A view_only  orders_masked        allowed        phone no address no
+  B read_role  orders (base query)  allowed        phone yes address yes
+  B read_role  orders_masked        allowed        phone no address no
+  B view_only  orders (base query)  denied (13)    phone - address -
+  B view_only  orders_masked        allowed        phone no address no
+  (1s)
+
+Done. Results in C:\Users\chang yubin\Documents\SEG2102_benchmark\results 
+Next: python make_report.py
+
+=== 4/5 Rebuilding Section IV ===
+Wrote Section_IV_Results_and_Discussion.docx
+Wrote C:\Users\chang yubin\Documents\SEG2102_benchmark\SEG2102_Final_Assessment_with_Section_IV.docx
+
+=== 5/5 Restarting MongoDB in normal mode (no login needed) ===
+MongoDB is back in normal mode. A new 'MongoDB rs0' window is open - keep it open.
+
+AC1 DONE.

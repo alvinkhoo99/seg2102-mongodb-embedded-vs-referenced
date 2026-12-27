@@ -1,0 +1,197 @@
+
+##### run started 2026-12-22 22:04:41 #####
+{"mongodb_version": "9.0.9", "host_os": "Microsoft Windows Workstation (build 26300)", "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD", "mem_mb": 31967, "python": "3.13.2", "pymongo": "4.20.3", "replica_set": "rs0", "on_battery": null}
+WARNING: report states Python 3.12.10; this is 3.13.2
+
+=== tier 10,000 (10k) ===
+  rule 8: 100/100 sampled orders identical in A and B
+ R1 ...
+  A R1         mean     0.212 ms  p95     0.275 ms  CV 4.6%  attempt 1
+  B R1         mean     0.539 ms  p95     0.702 ms  CV 5.4%  attempt 1
+  (1s)
+ R2 ...
+  A R2         mean     0.282 ms  p95     0.352 ms  CV 3.7%  attempt 1
+  B R2         mean     1.584 ms  p95     2.404 ms  CV 9.1%  attempt 1
+  (2s)
+ W1 ...
+  A W1         mean    14.082 ms  p95    14.451 ms  CV 1.9%  attempt 1
+  B W1         mean    29.814 ms  p95    30.467 ms  CV 0.4%  attempt 1
+  (27s)
+ U1 ...
+  A U1a        mean    14.881 ms  p95    15.294 ms  CV 0.6%  attempt 1
+  A U1b        mean    30.632 ms  p95    31.235 ms  CV 0.5%  attempt 1
+  B U1         mean    15.784 ms  p95    16.100 ms  CV 0.3%  attempt 1
+  (51s)
+ U2 ...
+  A U2a        mean    15.255 ms  p95    15.605 ms  CV 0.4%  attempt 1
+  A U2b        mean    31.002 ms  p95    31.570 ms  CV 0.3%  attempt 1
+  B U2         mean    15.796 ms  p95    16.127 ms  CV 0.3%  attempt 1
+  (56s)
+ T1 ...
+  A T1         mean    15.726 ms  p95    16.089 ms  CV 0.7%  attempt 1
+  B T1_no_txn  mean    31.845 ms  p95    32.113 ms  CV 2.1%  attempt 1
+  B T1_txn     mean    15.787 ms  p95    16.120 ms  CV 0.3%  attempt 1
+  (33s)
+ S1 ...
+  A total: data 7.101 MB, storage 20.836 MB, index 14.27 MB
+  B total: data 3.611 MB, storage 7.582 MB, index 22.414 MB
+  (0s)
+
+=== tier 50,000 (50k) ===
+  rule 8: 100/100 sampled orders identical in A and B
+ R1 ...
+  A R1         mean     0.253 ms  p95     0.302 ms  CV 1.9%  attempt 1
+  B R1         mean     0.571 ms  p95     0.727 ms  CV 3.0%  attempt 1
+  (1s)
+ R2 ...
+  A R2         mean     0.332 ms  p95     0.394 ms  CV 2.9%  attempt 1
+  B R2         mean     1.668 ms  p95     2.382 ms  CV 2.5%  attempt 1
+  (2s)
+ W1 ...
+  A W1         mean    13.581 ms  p95    14.266 ms  CV 1.7%  attempt 1
+  B W1         mean    29.125 ms  p95    30.224 ms  CV 0.7%  attempt 1
+  (27s)
+ U1 ...
+  A U1a        mean    14.605 ms  p95    15.256 ms  CV 1.0%  attempt 1
+  A U1b        mean    30.236 ms  p95    31.162 ms  CV 0.6%  attempt 1
+  B U1         mean    15.610 ms  p95    16.126 ms  CV 0.3%  attempt 1
+  (55s)
+ U2 ...
+  A U2a        mean    14.993 ms  p95    15.573 ms  CV 0.2%  attempt 1
+  A U2b        mean    30.458 ms  p95    31.480 ms  CV 0.5%  attempt 1
+  B U2         mean    15.602 ms  p95    16.166 ms  CV 0.2%  attempt 1
+  (55s)
+ T1 ...
+  A T1         mean    15.410 ms  p95    16.160 ms  CV 0.9%  attempt 1
+  B T1_no_txn  mean    30.864 ms  p95    32.244 ms  CV 1.0%  attempt 1
+  B T1_txn     mean    15.350 ms  p95    16.113 ms  CV 0.9%  attempt 1
+  (32s)
+ S1 ...
+  A total: data 35.515 MB, storage 49.273 MB, index 21.262 MB
+  B total: data 18.003 MB, storage 14.715 MB, index 36.938 MB
+  (1s)
+
+=== tier 250,000 (250k) ===
+  rule 8: 100/100 sampled orders identical in A and B
+ R1 ...
+  A R1         mean     0.260 ms  p95     0.331 ms  CV 1.7%  attempt 1
+  B R1         mean     0.785 ms  p95     1.064 ms  CV 7.0%  attempt 1
+  (1s)
+ R2 ...
+  A R2         mean     0.383 ms  p95     0.490 ms  CV 3.5%  attempt 1
+  B R2         mean     2.138 ms  p95     3.242 ms  CV 4.2%  attempt 1
+  (3s)
+ W1 ...
+  A W1         mean    13.878 ms  p95    14.690 ms  CV 1.4%  attempt 1
+  B W1         mean    29.447 ms  p95    30.419 ms  CV 0.3%  attempt 1
+  (27s)
+ U1 ...
+  A U1a        mean    14.682 ms  p95    15.305 ms  CV 0.4%  attempt 1
+  A U1b        mean    30.183 ms  p95    31.272 ms  CV 0.2%  attempt 1
+  B U1         mean    15.618 ms  p95    16.351 ms  CV 0.8%  attempt 1
+  (56s)
+ U2 ...
+  A U2a        mean    14.840 ms  p95    15.576 ms  CV 1.2%  attempt 1
+  A U2b        mean    30.476 ms  p95    31.531 ms  CV 0.5%  attempt 1
+  B U2         mean    15.612 ms  p95    16.180 ms  CV 1.0%  attempt 1
+  (56s)
+ T1 ...
+  A T1         mean    15.476 ms  p95    16.122 ms  CV 0.6%  attempt 1
+  B T1_no_txn  mean    31.185 ms  p95    32.123 ms  CV 0.5%  attempt 1
+  B T1_txn     mean    15.581 ms  p95    16.085 ms  CV 0.3%  attempt 1
+  (32s)
+ S1 ...
+  A total: data 178.132 MB, storage 191.5 MB, index 38.465 MB
+  B total: data 90.229 MB, storage 48.992 MB, index 78.457 MB
+  (1s)
+
+Done. Results in C:\Users\chang yubin\Documents\SEG2102_benchmark\results 
+Next: python make_report.py
+
+##### benchmarks finished - building Section IV #####
+Traceback (most recent call last):
+  File "C:\Users\chang yubin\Documents\SEG2102_benchmark\run_all.py", line 35, in <module>
+    runpy.run_path("make_report.py", run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "make_report.py", line 740, in <module>
+    main()
+    ~~~~^^
+  File "make_report.py", line 735, in main
+    build(d, v, tiers, figs, a.placeholder, a.first_table, a.first_fig).save(a.out)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "make_report.py", line 627, in build
+    D.para(t(
+           ~^
+        tab + " evaluates access control. A user with the built-in read role could see the customer phone "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        "collection, so a custom role can simply exclude customers. In the embedded design, every collection "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "that holds a copy must be protected by a view."))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "make_report.py", line 425, in <lambda>
+    t = lambda s: s.format_map(v)  # noqa: E731
+                  ~~~~~~~~~~~~^^^
+KeyError: 'ac_a_read_phone'
+
+##### ERROR - send Claude a screenshot #####
+
+##### run started 2026-12-22 22:15:29 #####
+{"mongodb_version": "9.0.9", "host_os": "Microsoft Windows Workstation (build 26300)", "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD", "mem_mb": 31967, "python": "3.13.2", "pymongo": "4.20.3", "replica_set": "rs0", "on_battery": null}
+WARNING: report states Python 3.12.10; this is 3.13.2
+
+=== tier 10,000 (10k) ===
+  rule 8: 100/100 sampled orders identical in A and B
+ S1 ...
+  A total: data 7.101 MB, storage 2.883 MB, index 0.734 MB
+  B total: data 3.611 MB, storage 1.332 MB, index 1.715 MB
+  (0s)
+
+Done. Results in C:\Users\chang yubin\Documents\SEG2102_benchmark\results 
+Next: python make_report.py
+
+##### benchmarks finished - building Section IV #####
+Wrote Section_IV_Results_and_Discussion.docx
+
+##### ALL DONE 22:15:31 - open Section_IV_Results_and_Discussion.docx #####
+
+##### run started 2026-12-22 22:15:36 #####
+{"mongodb_version": "9.0.9", "host_os": "Microsoft Windows Workstation (build 26300)", "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD", "mem_mb": 31967, "python": "3.13.2", "pymongo": "4.20.3", "replica_set": "rs0", "on_battery": null}
+WARNING: report states Python 3.12.10; this is 3.13.2
+
+=== tier 50,000 (50k) ===
+  rule 8: 100/100 sampled orders identical in A and B
+ S1 ...
+  A total: data 35.515 MB, storage 16.449 MB, index 3.352 MB
+  B total: data 18.003 MB, storage 6.953 MB, index 8.273 MB
+  (0s)
+
+Done. Results in C:\Users\chang yubin\Documents\SEG2102_benchmark\results 
+Next: python make_report.py
+
+##### benchmarks finished - building Section IV #####
+Wrote Section_IV_Results_and_Discussion.docx
+
+##### ALL DONE 22:15:38 - open Section_IV_Results_and_Discussion.docx #####
+
+##### run started 2026-12-22 22:15:58 #####
+{"mongodb_version": "9.0.9", "host_os": "Microsoft Windows Workstation (build 26300)", "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD", "mem_mb": 31967, "python": "3.13.2", "pymongo": "4.20.3", "replica_set": "rs0", "on_battery": null}
+WARNING: report states Python 3.12.10; this is 3.13.2
+
+=== tier 250,000 (250k) ===
+  rule 8: 100/100 sampled orders identical in A and B
+ S1 ...
+  A total: data 178.132 MB, storage 86.215 MB, index 16.648 MB
+  B total: data 90.229 MB, storage 37.145 MB, index 43.359 MB
+  (1s)
+
+Done. Results in C:\Users\chang yubin\Documents\SEG2102_benchmark\results 
+Next: python make_report.py
+
+##### benchmarks finished - building Section IV #####
+Wrote Section_IV_Results_and_Discussion.docx
+
+##### ALL DONE 22:16:01 - open Section_IV_Results_and_Discussion.docx #####

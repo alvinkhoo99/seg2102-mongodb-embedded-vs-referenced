@@ -1,0 +1,26 @@
+{
+  "captured": "2026-12-22T14:36:17+00:00",
+  "mongodb_version": "9.0.9",
+  "host_os": "Microsoft Windows Workstation (build 26300)",
+  "host_os_version": "10.0 (build 26300)",
+  "cpu_cores": 16,
+  "cpu_arch": "x86_64",
+  "mem_mb": 31967,
+  "storage_engine": "wiredTiger",
+  "wiredtiger_cache_bytes": 16222519296,
+  "replica_set": "rs0",
+  "client_ram_gb": 31.2,
+  "on_battery": null,
+  "client_platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "python": "3.13.2",
+  "pymongo": "4.20.3",
+  "run_rules": {
+    "WARMUP_RUNS": 10,
+    "TRIALS": 5,
+    "OPS_PER_TRIAL": 100,
+    "ID_SEED": 42,
+    "BULK_BATCH": 100,
+    "RERUN_CV_PCT": 15.0
+  }
+}

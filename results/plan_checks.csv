@@ -1,0 +1,13 @@
+tier,version,test,ops_explained,ops_with_collscan,uses_index,stages_seen,indexes_used
+10000,A,R1,500,0,yes,EXPRESS_IXSCAN,_id_
+10000,B,R1,500,0,yes,EXPRESS_IXSCAN,_id_ order_id_1
+10000,A,R2,500,0,yes,FETCH IXSCAN,customer.customer_id_1
+10000,B,R2,500,0,yes,FETCH IXSCAN,_id_ customer_id_1 order_id_1
+50000,A,R1,500,0,yes,EXPRESS_IXSCAN,_id_
+50000,B,R1,500,0,yes,EXPRESS_IXSCAN,_id_ order_id_1
+50000,A,R2,500,0,yes,FETCH IXSCAN,customer.customer_id_1
+50000,B,R2,500,0,yes,FETCH IXSCAN,_id_ customer_id_1 order_id_1
+250000,A,R1,500,0,yes,EXPRESS_IXSCAN,_id_
+250000,B,R1,500,0,yes,EXPRESS_IXSCAN,_id_ order_id_1
+250000,A,R2,500,0,yes,FETCH IXSCAN,customer.customer_id_1
+250000,B,R2,500,0,yes,FETCH IXSCAN,_id_ customer_id_1 order_id_1

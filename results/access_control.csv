@@ -1,0 +1,25 @@
+tier,version,test,user,target,access,phone_visible,address_visible
+10000,A,AC1,read_role,orders (base query),allowed,yes,yes
+10000,A,AC1,read_role,orders_masked,allowed,no,no
+10000,A,AC1,view_only,orders (base query),denied (13),-,-
+10000,A,AC1,view_only,orders_masked,allowed,no,no
+10000,B,AC1,read_role,orders (base query),allowed,yes,yes
+10000,B,AC1,read_role,orders_masked,allowed,no,no
+10000,B,AC1,view_only,orders (base query),denied (13),-,-
+10000,B,AC1,view_only,orders_masked,allowed,no,no
+50000,A,AC1,read_role,orders (base query),allowed,yes,yes
+50000,A,AC1,read_role,orders_masked,allowed,no,no
+50000,A,AC1,view_only,orders (base query),denied (13),-,-
+50000,A,AC1,view_only,orders_masked,allowed,no,no
+50000,B,AC1,read_role,orders (base query),allowed,yes,yes
+50000,B,AC1,read_role,orders_masked,allowed,no,no
+50000,B,AC1,view_only,orders (base query),denied (13),-,-
+50000,B,AC1,view_only,orders_masked,allowed,no,no
+250000,A,AC1,read_role,orders (base query),allowed,yes,yes
+250000,A,AC1,read_role,orders_masked,allowed,no,no
+250000,A,AC1,view_only,orders (base query),denied (13),-,-
+250000,A,AC1,view_only,orders_masked,allowed,no,no
+250000,B,AC1,read_role,orders (base query),allowed,yes,yes
+250000,B,AC1,read_role,orders_masked,allowed,no,no
+250000,B,AC1,view_only,orders (base query),denied (13),-,-
+250000,B,AC1,view_only,orders_masked,allowed,no,no
